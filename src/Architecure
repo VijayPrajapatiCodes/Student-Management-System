@@ -1,0 +1,5 @@
+OLD:
+Main → StudentService → ArrayList → FileUtil → File
+
+NEW:
+Main → StudentService → StudentDAO → DBConnection → MySQL
